@@ -14,7 +14,6 @@ AIを使ったサービスと、コミュニティのためのWebアプリを作
 | **[AIサプリ](https://aisapuri.jp/company.html)** | Intern | 2026.10 – Present |
 | **[SalesNow](https://salesnow.co.jp/about/)** | Intern | 2026.09 – Present |
 
-SalesNowでは、データ処理基盤の開発・改善と、AI生成データの品質改善に取り組んでいます。
 
 ## Featured Projects
 

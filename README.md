@@ -1,90 +1,40 @@
-<p align="center">
-  <img src="assets/profile/header.svg" alt="Haruhito Mabuchi — Web / AI Developer" width="100%">
-</p>
+<img src="assets/profile/header.png" alt="Haruhito Mabuchi（@haruhito0314）" width="100%">
 
-AIを使ったサービスと、コミュニティのためのWebアプリを作っています。  
-企画・情報設計・UIデザインから、フロントエンド、バックエンド、インフラ、公開後の運用まで担当しています。
+## こんにちは、Haruhitoです 👋
 
-**Toyota Technological Institute** · 2025–
+AIの新しい技術を追いかけていたら、いつの間にか自分でもアプリを作るようになっていました。
 
-## Experience
+今はWebやiOS向けのアプリを中心に、画面のデザインから実装、公開後の運用までやっています。
 
-| Company | Role | Period |
-| :--- | :--- | :--- |
-| **[AIサプリ](https://aisapuri.jp/company.html)** | Intern | 2026.10 – Present |
-| **[SalesNow](https://salesnow.co.jp/about/)** | Intern | 2026.09 – Present |
+## 作っているもの
 
+### [kikiha](https://kikiha.com/)
 
-## Featured Projects
+ZoomやGoogle Meet、Teamsでの会話をリアルタイムで文字起こし・翻訳するアプリです。会議後に議事録とTODOを自動でまとめます。
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://kikiha.com/"><img src="assets/works/kikiha-card.svg" alt="kikihaの紹介サイトを開く" width="480"></a>
 
-### kikiha
+### [TTI Intelligence](https://tti-intel.com/)
 
-<a href="https://kikiha.com/"><img src="assets/works/kikiha-card.svg" alt="kikihaのサービス紹介サイト" width="100%"></a>
+豊田工業大学の学生を中心としたAI・開発コミュニティのサイトです。活動の様子やメンバーの作品を紹介しています。
 
-**会議の会話を、字幕・翻訳・議事録へ。**
+<a href="https://tti-intel.com/"><img src="assets/works/tti-card.svg" alt="TTI Intelligenceのサイトを開く" width="480"></a>
 
-文字起こし、多言語翻訳、議事録・TODOの生成をまとめた会議AIアシスタント。Zoom・Google Meet・Teamsやマイクでの会話を、リアルタイムの字幕から会議後の振り返り・共有までつなぎます。
+### ほかに作ったもの
 
-サービス本体・紹介サイト・紹介動画を制作し、一般公開後の開発・運用まで担当しています。
+- **[株式会社CREAのコーポレートサイト](https://tech-crea.com/)**  
+  ページの構成を考えるところから、デザイン、実装、公開まで担当しました。
+- **[Discord Bot](https://github.com/haruhito0314/discord-bot)**  
+  チャンネルの管理、メッセージ履歴のバックアップと復元、通話に参加した時間の記録ができるBotです。
 
-`Next.js` `TypeScript` `PostgreSQL` `WebSocket`
+## 経歴
 
-**[Website ↗](https://kikiha.com/)** · [紹介動画 ↗](https://kikiha.com/demo)
+- 2026年10月〜　[AIサプリ](https://aisapuri.jp/company.html)でインターン
+- 2026年9月〜　[SalesNow](https://salesnow.co.jp/about/)でインターン
+- 2025年〜　豊田工業大学に在学
 
-</td>
-<td width="50%" valign="top">
+## 使っている技術
 
-### TTI Intelligence
-
-<a href="https://tti-intel.com/"><img src="assets/works/tti-card.svg" alt="TTI IntelligenceのWebサイト" width="100%"></a>
-
-**学びと開発の成果を、継続して公開できる場所へ。**
-
-豊田工業大学の学生を中心としたAI・開発コミュニティのWebサービス。活動紹介、学習コンテンツ、掲示板、開発成果、サイト内AI Assistantをまとめています。
-
-企画・設計・開発・AWS構築・運用を担当。
-
-`React` `TypeScript` `AWS CDK` `Lambda` `DynamoDB`
-
-**[Website ↗](https://tti-intel.com/)**
-
-</td>
-</tr>
-</table>
-
-## Other Projects
-
-- **[CREA コーポレートサイト](https://tech-crea.com/)** — 株式会社CREAの企業サイトを、設計・デザインから実装・公開まで一貫して担当しました。
-- **[Discord Bot](https://github.com/haruhito0314/discord-bot)** — チャンネル管理、メッセージ履歴のバックアップ・復元、通話参加時間の記録など、コミュニティ運営を支えるBot。
-
-## Tech Stack
-
-### Frontend
-
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-182940?style=for-the-badge&amp;logo=typescript&amp;logoColor=3178C6" height="28">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-182940?style=for-the-badge&amp;logo=javascript&amp;logoColor=F7DF1E" height="28">
-  <img alt="React" src="https://img.shields.io/badge/React-182940?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" height="28">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-182940?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=FFFFFF" height="28">
-</p>
-
-### Backend
-
-<p>
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-182940?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=5FA04E" height="28">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-182940?style=for-the-badge&amp;logo=postgresql&amp;logoColor=78A8CE" height="28">
-  <img alt="WebSocket" src="https://img.shields.io/badge/WebSocket-182940?style=for-the-badge&amp;logoColor=FFFFFF" height="28">
-</p>
-
-### Infrastructure
-
-<p>
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-182940?style=for-the-badge&amp;logoColor=FF9900" height="28">
-  <img alt="AWS CDK" src="https://img.shields.io/badge/AWS%20CDK-182940?style=for-the-badge&amp;logoColor=FF9900" height="28">
-  <img alt="Lambda" src="https://img.shields.io/badge/Lambda-182940?style=for-the-badge&amp;logo=awslambda&amp;logoColor=FF9900" height="28">
-  <img alt="DynamoDB" src="https://img.shields.io/badge/DynamoDB-182940?style=for-the-badge&amp;logo=amazondynamodb&amp;logoColor=7CA5FF" height="28">
-</p>
+- **フロントエンド**　`TypeScript` `JavaScript` `React` `Next.js`
+- **バックエンド**　`Node.js` `PostgreSQL` `WebSocket`
+- **インフラ**　`AWS CDK` `Lambda` `DynamoDB`
